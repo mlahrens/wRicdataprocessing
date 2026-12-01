@@ -1,0 +1,19 @@
+Package: wRicdataprocessing
+Title: Clean and Process Whole Room Indirect Calorimeter Data
+Version: 0.0.0.9000
+Authors@R: 
+    person(given="Monica", family="Ahrens", email="mahrens2@kumc.edu", role = c("aut", "cre"))
+Description: This package has functionality to go through the entire process required to prepare WRIC data for statistical analysis.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
+LazyData: true
+Imports: 
+    dplyr,
+    lubridate,
+    Matrix,
+    rlang,
+    stats
